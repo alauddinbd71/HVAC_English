@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CallFlow™ HVAC English Master File — চির জীবনের জন্য</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', 'Hind Siliguri', sans-serif;
+    background: #FAF8F4;
+    color: #222;
+    margin: 0;
+    padding: 0 0 100px;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+  /* ===== Header ===== */
+  .hero {
+    background: linear-gradient(135deg, #1F4E79 0%, #163A5C 100%);
+    color: #fff;
+    padding: 56px 24px 44px;
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: 36px;
+    font-weight: 800;
+    margin: 0 0 8px;
+    letter-spacing: -0.5px;
+  }
+  .hero .tagline {
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 20px;
+    opacity: 0.92;
+    margin-bottom: 6px;
+  }
+  .hero .brand {
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 15px;
+    opacity: 0.7;
+    margin-top: 18px;
+  }
+
+  /* ===== TOC ===== */
+  .toc {
+    background: #fff;
+    border: 1px solid #E2DED3;
+    border-radius: 14px;
+    padding: 28px 30px;
+    margin: -30px auto 40px;
+    max-width: 872px;
+    box-shadow: 0 8px 24px rgba(31,78,121,0.08);
+    position: relative;
+    z-index: 2;
+  }
+  .toc h2 {
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 22px;
+    color: #1F4E79;
+    margin: 0 0 16px;
+  }
+  .toc ol {
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 18px;
+    line-height: 2.1;
+    padding-left: 22px;
+    margin: 0;
+    columns: 1;
+  }
+  .toc a { color: #222; text-decoration: none; border-bottom: 1px dashed #ccc; }
+  .toc a:hover { color: #D97757; border-color: #D97757; }
+  .toc .en-hint { color: #999; font-family: 'Inter', sans-serif; font-size: 14px; }
+
+  /* ===== Section headers ===== */
+  h2.section-title {
+    font-size: 27px;
+    color: #fff;
+    background: #1F4E79;
+    padding: 14px 22px;
+    border-radius: 8px;
+    margin-top: 60px;
+    margin-bottom: 22px;
+    font-family: 'Hind Siliguri', sans-serif;
+    scroll-margin-top: 20px;
+  }
+  h3.sub-title {
+    font-size: 21px;
+    color: #1F4E79;
+    font-family: 'Hind Siliguri', sans-serif;
+    margin-top: 34px;
+    margin-bottom: 14px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #E2DED3;
+    scroll-margin-top: 20px;
+  }
+
+  /* ===== Cards: phrases ===== */
+  .card {
+    background: #fff;
+    border: 1px solid #E2DED3;
+    border-left: 6px solid #D97757;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 14px;
+  }
+  .en { font-size: 24px; font-weight: 700; color: #1a1a1a; line-height: 1.4; margin-bottom: 8px; }
+  .bn { font-family: 'Hind Siliguri', sans-serif; font-size: 20px; color: #444; line-height: 1.6; }
+
+  /* ===== Vocabulary grid ===== */
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+  .vcard {
+    background: #fff;
+    border: 1px solid #E2DED3;
+    border-left: 6px solid #D97757;
+    border-radius: 10px;
+    padding: 16px 20px;
+  }
+  .vcard .en { font-size: 24px; margin-bottom: 6px; }
+  .vcard .bn { font-size: 19px; }
+
+  /* ===== Objection tag ===== */
+  .tag {
+    display: inline-block;
+    background: #EAF3DE;
+    color: #3B6D11;
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 15px;
+    padding: 3px 13px;
+    border-radius: 20px;
+    margin: 6px 0 8px;
+  }
+
+  /* ===== Dialogue rows (script) ===== */
+  .row { display: flex; gap: 14px; margin-bottom: 16px; align-items: flex-start; }
+  .rtag {
+    flex: 0 0 88px;
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 6px 0;
+    border-radius: 8px;
+    text-align: center;
+    height: fit-content;
+  }
+  .rtag.you { background: #E6F1FB; color: #0C447C; }
+  .rtag.client { background: #FAECE7; color: #993C1D; }
+  .bubble { flex: 1; background: #fff; border: 1px solid #E2DED3; border-radius: 10px; padding: 14px 18px; }
+  .bubble .en { font-size: 21px; margin-bottom: 6px; }
+  .bubble .bn { font-size: 18px; }
+
+  /* ===== Template note / stat ===== */
+  .note {
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 17px;
+    color: #8a5a1f;
+    background: #FDF3E3;
+    border: 1px solid #F0DCB0;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+  }
+  .stat {
+    display: inline-block;
+    background: #FDEDE8;
+    color: #A63A1D;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 6px;
+  }
+  .fillin {
+    background: #FFF3C4;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-weight: 700;
+  }
+
+  hr { border: none; border-top: 2px dashed #E2DED3; margin: 34px 0; }
+
+  .backtotop {
+    display: inline-block;
+    margin-top: 30px;
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 15px;
+    color: #1F4E79;
+    text-decoration: none;
+    border-bottom: 1px dashed #1F4E79;
+  }
+
+  .portfolio-box {
+    background: #fff;
+    border: 1px solid #E2DED3;
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin-top: 20px;
+  }
+  .portfolio-box h3 { margin-top: 0; }
+  .portfolio-box ul { font-family: 'Hind Siliguri', sans-serif; font-size: 18px; line-height: 2; padding-left: 20px; }
+  .portfolio-box a { color: #1F4E79; word-break: break-all; }
+
+  .footer-brand {
+    text-align: center;
+    font-family: 'Hind Siliguri', sans-serif;
+    color: #999;
+    font-size: 15px;
+    margin-top: 70px;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero" id="top">
+  <h1>HVAC English Master File</h1>
+  <div class="tagline">ক্লায়েন্টের সাথে ইংরেজিতে কথা বলার জন্য — চির জীবনের জন্য একটি ফাইল</div>
+  <div class="brand">CallFlow™ Knowledge Series · Residential HVAC Growth Specialist</div>
+</div>
+
+<div class="wrap">
+
+  <div class="toc">
+    <h2>সূচিপত্র (Table of Contents)</h2>
+    <ol>
+      <li><a href="#vocab">সব থেকে জরুরি Vocabulary (৬ ভাগে)</a> <span class="en-hint">— Core Words</span></li>
+      <li><a href="#phrases">Client-এর সাথে বলার মতো Full Phrases (১০ ভাগে)</a> <span class="en-hint">— Sentences</span></li>
+      <li><a href="#hunting">নতুন ক্লায়েন্ট খোঁজার (Client Hunting) Vocabulary ও বাক্য</a></li>
+      <li><a href="#audit-vocab">Audit Report উপস্থাপনের Vocabulary ও বাক্য</a></li>
+      <li><a href="#first-call">প্রথম কথোপকথন — সম্পূর্ণ Script (Call/DM)</a></li>
+      <li><a href="#houston">Full Presentation Script — Word for Word Template</a> <span class="en-hint">(Houston কেস দিয়ে উদাহরণ)</span></li>
+      <li><a href="#portfolio">আমার Live Audit Report গুলো (Portfolio Links)</a></li>
+    </ol>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- SECTION 1: VOCABULARY -->
+  <!-- ============================================================ -->
+  <h2 class="section-title" id="vocab">১. সব থেকে জরুরি Vocabulary</h2>
+
+  <h3 class="sub-title">১.১ ব্যবসা ও সমস্যা সংক্রান্ত শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Audit</div><div class="bn">যাচাই / পর্যালোচনা</div></div>
+    <div class="vcard"><div class="en">Report</div><div class="bn">প্রতিবেদন</div></div>
+    <div class="vcard"><div class="en">Missed call</div><div class="bn">যে কল ধরা হয়নি</div></div>
+    <div class="vcard"><div class="en">Competitor</div><div class="bn">প্রতিদ্বন্দ্বী</div></div>
+    <div class="vcard"><div class="en">Ranking</div><div class="bn">অবস্থান / র‍্যাংকিং</div></div>
+    <div class="vcard"><div class="en">Review</div><div class="bn">রিভিউ / মূল্যায়ন</div></div>
+    <div class="vcard"><div class="en">Presence</div><div class="bn">উপস্থিতি (অনলাইনে)</div></div>
+    <div class="vcard"><div class="en">Gap</div><div class="bn">ঘাটতি / ফাঁক</div></div>
+    <div class="vcard"><div class="en">Estimate</div><div class="bn">আনুমানিক হিসাব</div></div>
+    <div class="vcard"><div class="en">Lead</div><div class="bn">সম্ভাব্য কাস্টমার</div></div>
+  </div>
+
+  <h3 class="sub-title">১.২ মার্কেটিং ও বিক্রয় শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Marketing</div><div class="bn">বিপণন</div></div>
+    <div class="vcard"><div class="en">Strategy</div><div class="bn">কৌশল</div></div>
+    <div class="vcard"><div class="en">Cost per lead</div><div class="bn">প্রতি লিডে খরচ</div></div>
+    <div class="vcard"><div class="en">ROI (Return on Investment)</div><div class="bn">বিনিয়োগের বিপরীতে লাভ</div></div>
+    <div class="vcard"><div class="en">Investment</div><div class="bn">বিনিয়োগ</div></div>
+    <div class="vcard"><div class="en">Budget</div><div class="bn">বাজেট</div></div>
+    <div class="vcard"><div class="en">Objection</div><div class="bn">আপত্তি</div></div>
+    <div class="vcard"><div class="en">Conversion</div><div class="bn">গ্রাহকে রূপান্তর</div></div>
+    <div class="vcard"><div class="en">Scope</div><div class="bn">কাজের পরিধি</div></div>
+    <div class="vcard"><div class="en">Package</div><div class="bn">প্যাকেজ / সেবা-বান্ডিল</div></div>
+  </div>
+
+  <h3 class="sub-title">১.৩ চুক্তি ও পেমেন্ট শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Agreement</div><div class="bn">চুক্তি</div></div>
+    <div class="vcard"><div class="en">Contract</div><div class="bn">চুক্তিপত্র</div></div>
+    <div class="vcard"><div class="en">Long-term</div><div class="bn">দীর্ঘমেয়াদী</div></div>
+    <div class="vcard"><div class="en">Month to month</div><div class="bn">মাসভিত্তিক</div></div>
+    <div class="vcard"><div class="en">Invoice</div><div class="bn">বিল / চালান</div></div>
+    <div class="vcard"><div class="en">Overdue</div><div class="bn">সময়সীমা পার হয়ে গেছে</div></div>
+    <div class="vcard"><div class="en">Payment</div><div class="bn">পরিশোধ</div></div>
+    <div class="vcard"><div class="en">Cancellation</div><div class="bn">বাতিলকরণ</div></div>
+    <div class="vcard"><div class="en">Penalty</div><div class="bn">জরিমানা</div></div>
+    <div class="vcard"><div class="en">Fee</div><div class="bn">ফি / মাশুল</div></div>
+  </div>
+
+  <h3 class="sub-title">১.৪ কাজ শুরু (Onboarding) সংক্রান্ত শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Onboarding</div><div class="bn">কাজ শুরুর প্রক্রিয়া</div></div>
+    <div class="vcard"><div class="en">Access</div><div class="bn">প্রবেশাধিকার</div></div>
+    <div class="vcard"><div class="en">Manager-level</div><div class="bn">ম্যানেজার-পর্যায়ের</div></div>
+    <div class="vcard"><div class="en">Owner access</div><div class="bn">মালিকের সম্পূর্ণ অধিকার</div></div>
+    <div class="vcard"><div class="en">Questionnaire</div><div class="bn">প্রশ্নপত্র / ফর্ম</div></div>
+    <div class="vcard"><div class="en">Check-in</div><div class="bn">খোঁজখবর নেওয়া</div></div>
+    <div class="vcard"><div class="en">Update</div><div class="bn">হালনাগাদ তথ্য</div></div>
+    <div class="vcard"><div class="en">Progress</div><div class="bn">অগ্রগতি</div></div>
+  </div>
+
+  <h3 class="sub-title">১.৫ ভাব ও অনুভূতি প্রকাশের শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Frustration</div><div class="bn">বিরক্তি / হতাশা</div></div>
+    <div class="vcard"><div class="en">Concern</div><div class="bn">দুশ্চিন্তা</div></div>
+    <div class="vcard"><div class="en">Skeptical</div><div class="bn">সন্দিহান</div></div>
+    <div class="vcard"><div class="en">Cautious</div><div class="bn">সতর্ক</div></div>
+    <div class="vcard"><div class="en">Confident</div><div class="bn">আত্মবিশ্বাসী</div></div>
+    <div class="vcard"><div class="en">Realistic</div><div class="bn">বাস্তবসম্মত</div></div>
+    <div class="vcard"><div class="en">Unrealistic</div><div class="bn">অবাস্তব</div></div>
+    <div class="vcard"><div class="en">Honest</div><div class="bn">সৎ</div></div>
+  </div>
+
+  <h3 class="sub-title">১.৬ সময় ও পরিমাণ সংক্রান্ত শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Roughly</div><div class="bn">আনুমানিকভাবে</div></div>
+    <div class="vcard"><div class="en">Specific</div><div class="bn">নির্দিষ্ট</div></div>
+    <div class="vcard"><div class="en">Recurring</div><div class="bn">পুনরাবৃত্তিমূলক</div></div>
+    <div class="vcard"><div class="en">Timeline</div><div class="bn">সময়সীমা</div></div>
+    <div class="vcard"><div class="en">Business days</div><div class="bn">কর্মদিবস</div></div>
+    <div class="vcard"><div class="en">Peak season</div><div class="bn">ব্যস্ত মৌসুম</div></div>
+  </div>
+
+  <a class="backtotop" href="#top">↑ উপরে সূচিপত্রে ফিরুন</a>
+
+  <!-- ============================================================ -->
+  <!-- SECTION 2: PHRASES -->
+  <!-- ============================================================ -->
+  <h2 class="section-title" id="phrases">২. Client-এর সাথে বলার মতো Full Phrases</h2>
+
+  <h3 class="sub-title">২.১ Cold Outreach — প্রথম যোগাযোগ</h3>
+  <div class="card"><div class="en">I'm not calling to sell you anything right now.</div><div class="bn">আমি এখন আপনার কাছে কিছু বিক্রি করার জন্য কল করছি না।</div></div>
+  <div class="card"><div class="en">Do you have sixty seconds for me to walk you through it?</div><div class="bn">আমাকে ষাট সেকেন্ড সময় দিতে পারবেন এটা বুঝিয়ে বলার জন্য?</div></div>
+  <div class="card"><div class="en">I found a couple of things that are likely costing you jobs every month.</div><div class="bn">আমি এমন কয়েকটা জিনিস পেয়েছি যেগুলোর কারণে প্রতি মাসে আপনার কাজ হারাচ্ছেন।</div></div>
+  <div class="card"><div class="en">I put together a short, free audit report specifically for your business.</div><div class="bn">আমি আপনার ব্যবসার জন্য বিশেষভাবে একটা সংক্ষিপ্ত, ফ্রি অডিট রিপোর্ট বানিয়েছি।</div></div>
+  <div class="card"><div class="en">Would you like me to send it over?</div><div class="bn">আপনি কি চান আমি এটা পাঠিয়ে দিই?</div></div>
+
+  <h3 class="sub-title">২.২ Discovery — প্রশ্ন করা</h3>
+  <div class="card"><div class="en">Can I ask a few quick questions so I understand your situation better?</div><div class="bn">আমি কি কয়েকটা প্রশ্ন করতে পারি, যাতে আপনার অবস্থাটা আরও ভালো বুঝতে পারি?</div></div>
+  <div class="card"><div class="en">How are most of your new customers finding you right now?</div><div class="bn">আপনার নতুন কাস্টমাররা এখন বেশিরভাগ কীভাবে আপনাকে খুঁজে পাচ্ছে?</div></div>
+  <div class="card"><div class="en">Roughly how many calls would you say you miss in a busy week?</div><div class="bn">ব্যস্ত সপ্তাহে আনুমানিক কতগুলো কল আপনি মিস করেন বলে মনে করেন?</div></div>
+  <div class="card"><div class="en">What's your biggest frustration with marketing so far?</div><div class="bn">এখন পর্যন্ত মার্কেটিং নিয়ে আপনার সবচেয়ে বড় বিরক্তি কী?</div></div>
+
+  <h3 class="sub-title">২.৩ Audit উপস্থাপন করা</h3>
+  <div class="card"><div class="en">I estimate you're losing between eight and fifteen potential jobs a month.</div><div class="bn">আমার হিসাবে আপনি মাসে আট থেকে পনেরোটা সম্ভাব্য কাজ হারাচ্ছেন।</div></div>
+  <div class="card"><div class="en">Want me to share my screen and walk you through it?</div><div class="bn">চান আমি স্ক্রিন শেয়ার করে আপনাকে পুরোটা বুঝিয়ে দিই?</div></div>
+  <div class="card"><div class="en">This shows exactly what a missed call costs you, using your own numbers.</div><div class="bn">এটা আপনার নিজের সংখ্যা দিয়ে দেখায় একটা মিস কল আপনার আসলে কত ক্ষতি করে।</div></div>
+
+  <h3 class="sub-title">২.৪ Objection Handling — আপত্তি সামলানো</h3>
+  <span class="tag">দাম বেশি মনে হলে</span>
+  <div class="card"><div class="en">What's your average job worth?</div><div class="bn">আপনার একটা গড় কাজের মূল্য কত হয়?</div></div>
+  <div class="card"><div class="en">It's not really a cost, it's closer to an investment that pays for itself.</div><div class="bn">এটা আসলে খরচ না, এটা এমন একটা বিনিয়োগ যেটা নিজেই নিজের দাম উঠিয়ে দেয়।</div></div>
+
+  <span class="tag">আগে থেকে কেউ আছে</span>
+  <div class="card"><div class="en">Are you happy with the cost per lead you're getting right now?</div><div class="bn">আপনি এখন যে খরচে লিড পাচ্ছেন তাতে কি সন্তুষ্ট?</div></div>
+  <div class="card"><div class="en">Would it hurt to see where those specific gaps are?</div><div class="bn">নির্দিষ্ট এই ঘাটতিগুলো কোথায় সেটা দেখলে ক্ষতি কী?</div></div>
+
+  <span class="tag">ভাবতে চায়</span>
+  <div class="card"><div class="en">Is it the cost, the timing, or something specific you want to think through?</div><div class="bn">এটা কি খরচ, সময়, নাকি নির্দিষ্ট কিছু যা নিয়ে আপনি ভাবতে চান?</div></div>
+
+  <span class="tag">আগে খারাপ অভিজ্ঞতা হয়েছে</span>
+  <div class="card"><div class="en">I don't ask for a long-term contract upfront.</div><div class="bn">আমি শুরুতেই দীর্ঘমেয়াদী চুক্তি চাই না।</div></div>
+  <div class="card"><div class="en">You see the results in the first thirty days, and only then decide.</div><div class="bn">প্রথম ত্রিশ দিনে আপনি ফলাফল দেখবেন, তারপরই সিদ্ধান্ত নেবেন।</div></div>
+
+  <span class="tag">দেশের বাইরে থেকে কাজ করছেন</span>
+  <div class="card"><div class="en">I work remotely as a specialist focused specifically on trades businesses.</div><div class="bn">আমি একজন specialist হিসেবে দূর থেকে কাজ করি, বিশেষভাবে trade বিজনেসের জন্য।</div></div>
+  <div class="card"><div class="en">I can jump on a video call anytime and walk you through exactly what I do.</div><div class="bn">যেকোনো সময় আমি ভিডিও কলে গিয়ে ঠিক কী করি সেটা দেখিয়ে দিতে পারি।</div></div>
+
+  <span class="tag">বাজেট নেই</span>
+  <div class="card"><div class="en">Is it truly the money, or is it more that you're not sure it'll pay off?</div><div class="bn">এটা কি আসলেই টাকার বিষয়, নাকি আপনি নিশ্চিত না এটা কাজ করবে কিনা?</div></div>
+
+  <h3 class="sub-title">২.৫ Pricing / Package</h3>
+  <div class="card"><div class="en">Most clients see that pay for itself within the first one or two jobs.</div><div class="bn">বেশিরভাগ ক্লায়েন্ট প্রথম এক বা দুইটা কাজেই খরচটা উঠিয়ে ফেলতে দেখেন।</div></div>
+  <div class="card"><div class="en">There's no long-term lock-in — it's month to month.</div><div class="bn">এখানে দীর্ঘমেয়াদী বাঁধন নেই — এটা মাস-ভিত্তিক।</div></div>
+  <div class="card"><div class="en">I'd rather earn your business every month than lock you into something.</div><div class="bn">আমি প্রতি মাসে আপনার বিশ্বাস অর্জন করতে চাই, আপনাকে বেঁধে রাখতে চাই না।</div></div>
+
+  <h3 class="sub-title">২.৬ Closing — সিদ্ধান্তে আনা</h3>
+  <div class="card"><div class="en">I'll send over a simple one-page agreement.</div><div class="bn">আমি একটা সহজ এক পাতার চুক্তি পাঠিয়ে দেব।</div></div>
+  <div class="card"><div class="en">I can have the first fixes live within five business days.</div><div class="bn">প্রথম কাজগুলো আমি পাঁচ কর্মদিবসের মধ্যে চালু করে দিতে পারব।</div></div>
+  <div class="card"><div class="en">Does that work for you?</div><div class="bn">এটা কি আপনার জন্য ঠিক আছে?</div></div>
+  <div class="card"><div class="en">No pressure, just review it whenever you get a chance.</div><div class="bn">কোনো চাপ নেই, সময় পেলে শুধু একটু দেখে নেবেন।</div></div>
+
+  <h3 class="sub-title">২.৭ Onboarding</h3>
+  <div class="card"><div class="en">Welcome aboard! Excited to start working with your business.</div><div class="bn">স্বাগতম! আপনার ব্যবসার সাথে কাজ শুরু করতে পেরে আমি উচ্ছ্বসিত।</div></div>
+  <div class="card"><div class="en">I'll only need manager-level access, not owner access.</div><div class="bn">আমার শুধু manager-level access লাগবে, owner access না।</div></div>
+  <div class="card"><div class="en">You stay in full control and can remove my access anytime.</div><div class="bn">পুরো নিয়ন্ত্রণ আপনার হাতেই থাকবে, যেকোনো সময় আমার access বাতিল করতে পারবেন।</div></div>
+  <div class="card"><div class="en">I'll check in with you every Friday with a short update.</div><div class="bn">প্রতি শুক্রবার আমি একটা ছোট আপডেট দিয়ে যোগাযোগ করব।</div></div>
+
+  <h3 class="sub-title">২.৮ Follow-up</h3>
+  <div class="card"><div class="en">Just following up on the audit I sent over.</div><div class="bn">আমি যে অডিট পাঠিয়েছিলাম সেটার একটা ফলো-আপ করছি।</div></div>
+  <div class="card"><div class="en">Did you get a chance to look at it?</div><div class="bn">সেটা দেখার সুযোগ হয়েছে কি?</div></div>
+  <div class="card"><div class="en">I don't want to keep bothering you, so this'll be my last check-in.</div><div class="bn">আমি আপনাকে বিরক্ত করতে চাই না, তাই এটাই আমার শেষ যোগাযোগ হবে।</div></div>
+
+  <h3 class="sub-title">২.৯ কঠিন পরিস্থিতি</h3>
+  <div class="card"><div class="en">I hear you, and I understand the frustration.</div><div class="bn">আমি শুনছি, আর আপনার বিরক্তিটা বুঝতে পারছি।</div></div>
+  <div class="card"><div class="en">Can we look at this together?</div><div class="bn">চলুন আমরা এটা একসাথে দেখি?</div></div>
+  <div class="card"><div class="en">I want to be honest with you rather than promise something unrealistic.</div><div class="bn">অবাস্তব কিছু প্রতিশ্রুতি দেওয়ার চেয়ে আমি আপনার সাথে সৎ থাকতে চাই।</div></div>
+  <div class="card"><div class="en">If there's something I can fix, I'd rather fix it than lose you as a client.</div><div class="bn">যদি এমন কিছু থাকে যা আমি ঠিক করতে পারি, আমি সেটা ঠিক করতে চাই, আপনাকে হারাতে চাই না।</div></div>
+
+  <h3 class="sub-title">২.১০ দ্রুত ব্যবহারের Phrase</h3>
+  <div class="card"><div class="en">That makes sense, tell me more about that.</div><div class="bn">এটা যৌক্তিক, এই বিষয়ে আরেকটু বলুন তো।</div></div>
+  <div class="card"><div class="en">That's a fair concern.</div><div class="bn">এটা একটা যৌক্তিক দুশ্চিন্তা।</div></div>
+  <div class="card"><div class="en">Let's slow down and go through this together.</div><div class="bn">চলুন একটু ধীরে এগিয়ে একসাথে পুরোটা দেখি।</div></div>
+  <div class="card"><div class="en">Every missed call is a missed job.</div><div class="bn">প্রতিটা মিস হওয়া কল মানেই একটা হারানো কাজ।</div></div>
+
+  <a class="backtotop" href="#top">↑ উপরে সূচিপত্রে ফিরুন</a>
+
+  <!-- ============================================================ -->
+  <!-- SECTION 3: CLIENT HUNTING -->
+  <!-- ============================================================ -->
+  <h2 class="section-title" id="hunting">৩. নতুন ক্লায়েন্ট খোঁজার (Client Hunting) Vocabulary ও বাক্য</h2>
+
+  <h3 class="sub-title">৩.১ খোঁজাখুঁজি (Prospecting) সংক্রান্ত শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Prospect</div><div class="bn">সম্ভাব্য ক্লায়েন্ট</div></div>
+    <div class="vcard"><div class="en">Prospecting</div><div class="bn">সম্ভাব্য ক্লায়েন্ট খোঁজা</div></div>
+    <div class="vcard"><div class="en">Target audience</div><div class="bn">লক্ষ্য গ্রাহকগোষ্ঠী</div></div>
+    <div class="vcard"><div class="en">Ideal client</div><div class="bn">আদর্শ ক্লায়েন্ট</div></div>
+    <div class="vcard"><div class="en">Niche</div><div class="bn">বিশেষ ক্ষেত্র / খাত</div></div>
+    <div class="vcard"><div class="en">Outreach</div><div class="bn">যোগাযোগ পৌঁছানো</div></div>
+    <div class="vcard"><div class="en">Cold outreach</div><div class="bn">অপরিচিতভাবে প্রথম যোগাযোগ</div></div>
+    <div class="vcard"><div class="en">List building</div><div class="bn">সম্ভাব্য ক্লায়েন্টের তালিকা বানানো</div></div>
+  </div>
+
+  <h3 class="sub-title">৩.২ লিড ও পাইপলাইন সংক্রান্ত শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Cold lead</div><div class="bn">এখনো আগ্রহ দেখায়নি এমন লিড</div></div>
+    <div class="vcard"><div class="en">Warm lead</div><div class="bn">কিছুটা আগ্রহী লিড</div></div>
+    <div class="vcard"><div class="en">Qualified lead</div><div class="bn">উপযুক্ত বলে যাচাই হওয়া লিড</div></div>
+    <div class="vcard"><div class="en">Pipeline</div><div class="bn">চলমান সম্ভাব্য ক্লায়েন্টের তালিকা</div></div>
+    <div class="vcard"><div class="en">Qualify</div><div class="bn">উপযুক্ত কিনা যাচাই করা</div></div>
+    <div class="vcard"><div class="en">Disqualify</div><div class="bn">অনুপযুক্ত বলে বাদ দেওয়া</div></div>
+    <div class="vcard"><div class="en">Decision maker</div><div class="bn">সিদ্ধান্ত গ্রহণকারী ব্যক্তি</div></div>
+    <div class="vcard"><div class="en">Gatekeeper</div><div class="bn">যিনি সরাসরি মালিকের কাছে পৌঁছাতে বাধা</div></div>
+  </div>
+
+  <h3 class="sub-title">৩.৩ যোগাযোগ ও রেসপন্স সংক্রান্ত শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Response rate</div><div class="bn">উত্তর পাওয়ার হার</div></div>
+    <div class="vcard"><div class="en">Open rate</div><div class="bn">মেসেজ খোলার হার</div></div>
+    <div class="vcard"><div class="en">Engagement</div><div class="bn">সাড়া / আগ্রহের প্রকাশ</div></div>
+    <div class="vcard"><div class="en">Follow-up</div><div class="bn">পুনরায় যোগাযোগ করা</div></div>
+    <div class="vcard"><div class="en">Pitch</div><div class="bn">প্রস্তাব উপস্থাপন</div></div>
+    <div class="vcard"><div class="en">Elevator pitch</div><div class="bn">খুব সংক্ষিপ্ত আকর্ষণীয় প্রস্তাব</div></div>
+    <div class="vcard"><div class="en">Value proposition</div><div class="bn">মূল্য/উপকারের প্রস্তাবনা</div></div>
+    <div class="vcard"><div class="en">Personalize</div><div class="bn">নির্দিষ্ট ব্যক্তির জন্য সাজানো</div></div>
+  </div>
+
+  <h3 class="sub-title">৩.৪ রেফারেল ও নেটওয়ার্কিং শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Referral</div><div class="bn">পরিচিতের মাধ্যমে সুপারিশ</div></div>
+    <div class="vcard"><div class="en">Networking</div><div class="bn">পরিচিতি বাড়ানো</div></div>
+    <div class="vcard"><div class="en">Partnership</div><div class="bn">অংশীদারিত্ব</div></div>
+    <div class="vcard"><div class="en">Word of mouth</div><div class="bn">মুখে মুখে প্রচার</div></div>
+    <div class="vcard"><div class="en">Case study</div><div class="bn">সফলতার বাস্তব উদাহরণ</div></div>
+    <div class="vcard"><div class="en">Testimonial</div><div class="bn">ক্লায়েন্টের প্রশংসাসূচক মন্তব্য</div></div>
+    <div class="vcard"><div class="en">Track record</div><div class="bn">অতীতের কাজের প্রমাণ</div></div>
+    <div class="vcard"><div class="en">Credibility</div><div class="bn">বিশ্বাসযোগ্যতা</div></div>
+  </div>
+
+  <h3 class="sub-title">৩.৫ ফলাফল ও সিদ্ধান্ত সংক্রান্ত শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Close rate</div><div class="bn">ডিল বন্ধ করার হার</div></div>
+    <div class="vcard"><div class="en">Conversion</div><div class="bn">ক্লায়েন্টে রূপান্তর</div></div>
+    <div class="vcard"><div class="en">No-show</div><div class="bn">কল/মিটিং-এ না আসা</div></div>
+    <div class="vcard"><div class="en">Ghosted</div><div class="bn">হঠাৎ যোগাযোগ বন্ধ করে দেওয়া</div></div>
+    <div class="vcard"><div class="en">Follow through</div><div class="bn">শেষ পর্যন্ত লেগে থাকা</div></div>
+    <div class="vcard"><div class="en">Persistence</div><div class="bn">অধ্যবসায় / লেগে থাকা</div></div>
+  </div>
+
+  <h3 class="sub-title">৩.৬ ক্লায়েন্ট হান্টিং-এ বলার মতো পূর্ণ বাক্য</h3>
+  <div class="card"><div class="en">I'm building a list of HVAC businesses in this area.</div><div class="bn">আমি এই এলাকার HVAC ব্যবসার একটা তালিকা তৈরি করছি।</div></div>
+  <div class="card"><div class="en">Are you the owner or the person who handles marketing decisions?</div><div class="bn">আপনি কি মালিক, নাকি যিনি মার্কেটিং সিদ্ধান্ত নেন?</div></div>
+  <div class="card"><div class="en">I focus specifically on trades businesses like yours.</div><div class="bn">আমি বিশেষভাবে আপনার মতো trade ব্যবসাগুলো নিয়েই কাজ করি।</div></div>
+  <div class="card"><div class="en">Do you know anyone else in the HVAC industry who might benefit from this?</div><div class="bn">HVAC ইন্ডাস্ট্রিতে আপনার পরিচিত এমন কেউ আছে যার এটা কাজে লাগতে পারে?</div></div>
+  <div class="card"><div class="en">I'll add you to my follow-up list and check back next week.</div><div class="bn">আমি আপনাকে follow-up তালিকায় রাখব, পরের সপ্তাহে আবার যোগাযোগ করব।</div></div>
+  <div class="card"><div class="en">This isn't a mass message — I looked at your business specifically.</div><div class="bn">এটা কোনো সাধারণ mass মেসেজ না — আমি বিশেষভাবে আপনার ব্যবসাটাই দেখেছি।</div></div>
+
+  <a class="backtotop" href="#top">↑ উপরে সূচিপত্রে ফিরুন</a>
+
+  <!-- ============================================================ -->
+  <!-- SECTION 4: AUDIT PRESENTATION VOCAB -->
+  <!-- ============================================================ -->
+  <h2 class="section-title" id="audit-vocab">৪. Audit Report উপস্থাপনের Vocabulary ও বাক্য</h2>
+
+  <h3 class="sub-title">৪.১ স্ক্রিন শেয়ার ও শুরু করার শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Screen share</div><div class="bn">স্ক্রিন শেয়ার করা</div></div>
+    <div class="vcard"><div class="en">Walk through</div><div class="bn">ধাপে ধাপে বুঝিয়ে দেওয়া</div></div>
+    <div class="vcard"><div class="en">Pull up</div><div class="bn">খুলে দেখানো</div></div>
+    <div class="vcard"><div class="en">Take a look at</div><div class="bn">একটু দেখা</div></div>
+    <div class="vcard"><div class="en">In detail</div><div class="bn">বিস্তারিতভাবে</div></div>
+    <div class="vcard"><div class="en">Step by step</div><div class="bn">ধাপে ধাপে</div></div>
+    <div class="vcard"><div class="en">Overview</div><div class="bn">সংক্ষিপ্ত চিত্র</div></div>
+    <div class="vcard"><div class="en">Breakdown</div><div class="bn">ভেঙে বিশ্লেষণ</div></div>
+  </div>
+
+  <h3 class="sub-title">৪.২ রিপোর্টের গঠন সংক্রান্ত শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Section</div><div class="bn">অংশ / বিভাগ</div></div>
+    <div class="vcard"><div class="en">Current standing</div><div class="bn">বর্তমান অবস্থান</div></div>
+    <div class="vcard"><div class="en">Findings</div><div class="bn">অনুসন্ধানের ফলাফল</div></div>
+    <div class="vcard"><div class="en">Roadmap</div><div class="bn">কর্মপরিকল্পনা</div></div>
+    <div class="vcard"><div class="en">Ready-to-implement</div><div class="bn">সাথে সাথে প্রয়োগযোগ্য</div></div>
+    <div class="vcard"><div class="en">Action item</div><div class="bn">করণীয় কাজ</div></div>
+    <div class="vcard"><div class="en">Recommendation</div><div class="bn">সুপারিশ</div></div>
+    <div class="vcard"><div class="en">Fix</div><div class="bn">সমাধান / ঠিক করা</div></div>
+  </div>
+
+  <h3 class="sub-title">৪.৩ তুলনা ও তথ্য-ভিত্তিক শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Compare</div><div class="bn">তুলনা করা</div></div>
+    <div class="vcard"><div class="en">Notice</div><div class="bn">লক্ষ্য করা</div></div>
+    <div class="vcard"><div class="en">Based on</div><div class="bn">-এর ভিত্তিতে</div></div>
+    <div class="vcard"><div class="en">Data</div><div class="bn">তথ্য-উপাত্ত</div></div>
+    <div class="vcard"><div class="en">Number</div><div class="bn">সংখ্যা</div></div>
+    <div class="vcard"><div class="en">Calculation</div><div class="bn">হিসাব-নিকাশ</div></div>
+    <div class="vcard"><div class="en">Benchmark</div><div class="bn">মানদণ্ড</div></div>
+    <div class="vcard"><div class="en">Trend</div><div class="bn">প্রবণতা</div></div>
+  </div>
+
+  <h3 class="sub-title">৪.৪ প্রভাব ও অগ্রাধিকার সংক্রান্ত শব্দ</h3>
+  <div class="grid">
+    <div class="vcard"><div class="en">Impact</div><div class="bn">প্রভাব</div></div>
+    <div class="vcard"><div class="en">High-impact</div><div class="bn">সবচেয়ে বেশি প্রভাবশালী</div></div>
+    <div class="vcard"><div class="en">Priority</div><div class="bn">অগ্রাধিকার</div></div>
+    <div class="vcard"><div class="en">Opportunity</div><div class="bn">সম্ভাবনা</div></div>
+    <div class="vcard"><div class="en">Potential</div><div class="bn">সম্ভাব্যতা</div></div>
+    <div class="vcard"><div class="en">Recovery</div><div class="bn">পুনরুদ্ধার</div></div>
+    <div class="vcard"><div class="en">Growth</div><div class="bn">প্রবৃদ্ধি</div></div>
+    <div class="vcard"><div class="en">Insight</div><div class="bn">অন্তর্দৃষ্টি / গভীর বোঝাপড়া</div></div>
+  </div>
+
+  <h3 class="sub-title">৪.৫ উপস্থাপনার সময় বলার মতো পূর্ণ বাক্য</h3>
+  <div class="card"><div class="en">Can I share my screen and walk you through it?</div><div class="bn">আমি কি স্ক্রিন শেয়ার করে আপনাকে পুরোটা বুঝিয়ে দিতে পারি?</div></div>
+  <div class="card"><div class="en">Let's start with the current standing section.</div><div class="bn">চলুন প্রথমে current standing অংশ থেকে শুরু করি।</div></div>
+  <div class="card"><div class="en">Notice how your competitor has more reviews than you here.</div><div class="bn">লক্ষ্য করুন, এখানে আপনার প্রতিদ্বন্দ্বীর রিভিউ আপনার চেয়ে বেশি।</div></div>
+  <div class="card"><div class="en">This section shows exactly what it's costing you, based on your own numbers.</div><div class="bn">এই অংশটা আপনার নিজের সংখ্যা দিয়ে দেখায় এটা আপনার আসলে কত খরচ করাচ্ছে।</div></div>
+  <div class="card"><div class="en">The third section is the roadmap, starting with the highest-impact fixes.</div><div class="bn">তৃতীয় অংশটা হলো roadmap, যেটা সবচেয়ে বেশি প্রভাবশালী সমাধান দিয়ে শুরু হয়।</div></div>
+  <div class="card"><div class="en">Everything here is ready to implement right away.</div><div class="bn">এখানে সবকিছুই এখনই প্রয়োগ করার জন্য প্রস্তুত।</div></div>
+  <div class="card"><div class="en">Does this breakdown make sense so far?</div><div class="bn">এই পুরো বিশ্লেষণ এখন পর্যন্ত বোধগম্য হচ্ছে কি?</div></div>
+
+  <a class="backtotop" href="#top">↑ উপরে সূচিপত্রে ফিরুন</a>
+
+  <!-- ============================================================ -->
+  <!-- SECTION 5: FIRST CONVERSATION SCRIPT -->
+  <!-- ============================================================ -->
+  <h2 class="section-title" id="first-call">৫. প্রথম কথোপকথন — সম্পূর্ণ Script</h2>
+  <div class="note">এটা প্রতিটা নতুন ক্লায়েন্টের প্রথম কল বা DM-এর জন্য জেনারেল template — [Name] এর জায়গায় ক্লায়েন্টের নাম বসিয়ে ব্যবহার করবেন।</div>
+
+  <h3 class="sub-title">ধাপ ১ — পরিচয় ও কারণ বলা</h3>
+  <div class="row"><div class="rtag you">You</div><div class="bubble"><div class="en">Hi, is this <span class="fillin">[Name]</span>? This is <span class="fillin">[Your Name]</span> — I'm not calling to sell you anything right now.</div><div class="bn">হাই, এটা কি [নাম]? আমি [আপনার নাম] — আমি এখন কিছু বিক্রি করার জন্য কল করিনি।</div></div></div>
+  <div class="row"><div class="rtag client">Client</div><div class="bubble"><div class="en">Okay... what's this about?</div><div class="bn">আচ্ছা... এটা কী নিয়ে?</div></div></div>
+  <div class="row"><div class="rtag you">You</div><div class="bubble"><div class="en">I spent about twenty minutes looking at how your business shows up online, and I found a couple of things that are likely costing you jobs every month.</div><div class="bn">আমি প্রায় বিশ মিনিট ধরে আপনার ব্যবসা অনলাইনে কীভাবে দেখায় সেটা দেখেছি, আর কয়েকটা জিনিস পেয়েছি যা প্রতি মাসে আপনার কাজ হারাচ্ছে।</div></div></div>
+
+  <h3 class="sub-title">ধাপ ২ — সময় চাওয়া</h3>
+  <div class="row"><div class="rtag you">You</div><div class="bubble"><div class="en">Do you have sixty seconds for me to walk you through what I found?</div><div class="bn">আমি যা পেয়েছি সেটা বলার জন্য আপনার ষাট সেকেন্ড সময় হবে?</div></div></div>
+  <div class="row"><div class="rtag client">Client</div><div class="bubble"><div class="en">Yeah, sure, go ahead.</div><div class="bn">হ্যাঁ, ঠিক আছে, বলুন।</div></div></div>
+
+  <h3 class="sub-title">ধাপ ৩ — সমস্যা তুলে ধরা (Pain)</h3>
+  <div class="row"><div class="rtag you">You</div><div class="bubble"><div class="en">When someone searches "emergency AC repair near me" in your area, three of your competitors show up before you, and they all have more reviews than you.</div><div class="bn">যখন কেউ আপনার এলাকায় "emergency AC repair near me" সার্চ করে, আপনার তিনজন প্রতিদ্বন্দ্বী আপনার আগে দেখা যায়, আর তাদের সবার রিভিউও আপনার চেয়ে বেশি।</div></div></div>
+  <div class="row"><div class="rtag client">Client</div><div class="bubble"><div class="en">Hmm, I didn't know that.</div><div class="bn">হুম, আমি এটা জানতাম না।</div></div></div>
+
+  <h3 class="sub-title">ধাপ ৪ — কয়েকটা সাধারণ প্রশ্ন (Discovery)</h3>
+  <div class="row"><div class="rtag you">You</div><div class="bubble"><div class="en">Can I ask a couple of quick questions so I understand your situation better?</div><div class="bn">আমি কি কয়েকটা প্রশ্ন করতে পারি, যাতে আপনার অবস্থাটা আরও ভালোভাবে বুঝতে পারি?</div></div></div>
+  <div class="row"><div class="rtag you">You</div><div class="bubble"><div class="en">How are most of your new customers finding you right now?</div><div class="bn">আপনার নতুন কাস্টমাররা এখন বেশিরভাগ কীভাবে আপনাকে খুঁজে পায়?</div></div></div>
+  <div class="row"><div class="rtag client">Client</div><div class="bubble"><div class="en">Mostly Google, and some word of mouth.</div><div class="bn">বেশিরভাগ গুগল থেকে, আর কিছুটা মুখে মুখে প্রচার থেকে।</div></div></div>
+  <div class="row"><div class="rtag you">You</div><div class="bubble"><div class="en">Are you currently running any paid ads, like Google Ads?</div><div class="bn">আপনি কি এখন কোনো পেইড অ্যাড চালাচ্ছেন, যেমন Google Ads?</div></div></div>
+  <div class="row"><div class="rtag client">Client</div><div class="bubble"><div class="en">No, not right now.</div><div class="bn">না, এখন না।</div></div></div>
+
+  <h3 class="sub-title">ধাপ ৫ — প্রমাণ/রিপোর্ট দেখানোর প্রস্তাব (Proof)</h3>
+  <div class="row"><div class="rtag you">You</div><div class="bubble"><div class="en">I actually put together a free audit report specifically for your business — would you like me to send it over?</div><div class="bn">আমি আসলে আপনার ব্যবসার জন্য বিশেষভাবে একটা ফ্রি অডিট রিপোর্ট বানিয়েছি — চান কি আমি এটা পাঠিয়ে দিই?</div></div></div>
+  <div class="row"><div class="rtag client">Client</div><div class="bubble"><div class="en">Sure, send it to my email.</div><div class="bn">ঠিক আছে, আমার ইমেইলে পাঠিয়ে দিন।</div></div></div>
+
+  <h3 class="sub-title">ধাপ ৬ — সাধারণ প্রথম আপত্তি</h3>
+  <div class="row"><div class="rtag client">Client</div><div class="bubble"><div class="en">Where are you based, by the way? Are you local?</div><div class="bn">আপনি আসলে কোথায় থাকেন? আপনি কি লোকাল?</div></div></div>
+  <div class="row"><div class="rtag you">You</div><div class="bubble"><div class="en">I work remotely as a specialist focused specifically on trades businesses like HVAC across the US and Canada.</div><div class="bn">আমি একজন specialist হিসেবে দূর থেকে কাজ করি, বিশেষভাবে US আর Canada জুড়ে HVAC-এর মতো trade ব্যবসাগুলো নিয়ে।</div></div></div>
+
+  <h3 class="sub-title">ধাপ ৭ — পরবর্তী ধাপ ঠিক করা (Soft Close)</h3>
+  <div class="row"><div class="rtag you">You</div><div class="bubble"><div class="en">I'll send the report over today. Would you have fifteen minutes later this week for me to walk you through it?</div><div class="bn">আমি আজই রিপোর্টটা পাঠিয়ে দেব। এই সপ্তাহে কোনোদিন আপনার পনেরো মিনিট হবে যাতে আমি আপনাকে পুরোটা বুঝিয়ে দিতে পারি?</div></div></div>
+  <div class="row"><div class="rtag client">Client</div><div class="bubble"><div class="en">Yeah, let's say Thursday afternoon.</div><div class="bn">হ্যাঁ, ধরুন বৃহস্পতিবার বিকেলে।</div></div></div>
+  <div class="row"><div class="rtag you">You</div><div class="bubble"><div class="en">Perfect, I'll send you a calendar invite. Talk soon!</div><div class="bn">চমৎকার, আমি আপনাকে একটা ক্যালেন্ডার আমন্ত্রণ পাঠিয়ে দেব। শীঘ্রই কথা হবে!</div></div></div>
+
+  <a class="backtotop" href="#top">↑ উপরে সূচিপত্রে ফিরুন</a>
+
+  <!-- ============================================================ -->
+  <!-- SECTION 6: HOUSTON PRESENTATION SCRIPT (TEMPLATE) -->
+  <!-- ============================================================ -->
+  <h2 class="section-title" id="houston">৬. Full Presentation Script — Word for Word Template</h2>
+  <div class="note">এই স্ক্রিপ্টটা Houston HVAC Express রিপোর্টের সংখ্যা দিয়ে বানানো — এটাকে টেমপ্লেট হিসেবে ব্যবহার করুন। নতুন ক্লায়েন্টের জন্য শুধু <span class="fillin">[stat]</span>, নাম আর সংখ্যাগুলো পাল্টে নেবেন, বাকি sentence structure একই রাখবেন।</div>
+
+  <h3 class="sub-title">৬.১ শুরুতে — স্কোর দেখানো</h3>
+  <div class="card"><div class="en">Thanks for hopping on, <span class="fillin">[Name]</span>. Let me share my screen and walk you through what I found.</div><div class="bn">সময় দেওয়ার জন্য ধন্যবাদ, [নাম]। আমি স্ক্রিন শেয়ার করে আপনাকে যা পেয়েছি তা দেখাচ্ছি।</div></div>
+  <div class="card"><div class="en">Right at the top, you'll see your Business Intelligence Score is <span class="stat">43 out of 100</span> — that puts you in the "Below Average" band.</div><div class="bn">একদম উপরে দেখবেন আপনার Business Intelligence Score <span class="stat">১০০-তে ৪৩</span> — এটা "Below Average" ধরনের মধ্যে পড়ে।</div></div>
+  <div class="card"><div class="en">But the single biggest problem is this — your homepage takes over 40 seconds to load on a phone. During that time, most homeowners have already gone back to Google and called someone else.</div><div class="bn">কিন্তু সবচেয়ে বড় সমস্যাটা হলো — আপনার হোমপেজ ফোনে লোড হতে চল্লিশ সেকেন্ডের বেশি সময় নেয়। এই সময়ে বেশিরভাগ homeowner গুগলে ফিরে গিয়ে অন্য কাউকে কল করে ফেলে।</div></div>
+
+  <h3 class="sub-title">৬.২ টাকার অংকে সমস্যা দেখানো (Pain)</h3>
+  <div class="card"><div class="en">I broke this down by two tracks, since you serve both homeowners and businesses — Residential and Commercial.</div><div class="bn">আমি এটাকে দুইভাগে ভেঙেছি, কারণ আপনি বাড়ির মালিক আর ব্যবসা — দুই ধরনের ক্লায়েন্টকেই সার্ভিস দেন — Residential আর Commercial।</div></div>
+  <div class="card"><div class="en">Combined, that comes out to roughly <span class="stat">$53,900 a month</span> in revenue that's currently invisible to you.</div><div class="bn">দুটো মিলিয়ে মাসে আনুমানিক <span class="stat">$৫৩,৯০০</span> রেভিনিউ, যেটা এখন আপনার কাছে অদৃশ্য থেকে যাচ্ছে।</div></div>
+  <div class="card"><div class="en">Of that, twenty-five thousand dollars is directly traceable to three named competitors outranking you in the Map Pack every single day.</div><div class="bn">এর মধ্যে পঁচিশ হাজার ডলার সরাসরি তিনজন নির্দিষ্ট প্রতিদ্বন্দ্বীর সাথে সম্পর্কিত, যারা প্রতিদিন Map Pack-এ আপনার আগে দেখা যাচ্ছে।</div></div>
+
+  <h3 class="sub-title">৬.৩ প্রতিদ্বন্দ্বী দেখানো (Proof)</h3>
+  <div class="card"><div class="en">Take Spring Branch AC, for example — they have five times your review count and list themselves as open 24 hours.</div><div class="bn">যেমন ধরুন Spring Branch AC — তাদের রিভিউ সংখ্যা আপনার পাঁচগুণ, আর তারা নিজেদের 24-ঘণ্টা খোলা বলে লিস্ট করে রেখেছে।</div></div>
+  <div class="card"><div class="en">But here's the good news — your reviews already mention Joseph by name and say he never tries to upsell. Their reviews don't have that. That's a trust story they simply can't copy.</div><div class="bn">তবে ভালো খবর হলো — আপনার রিভিউগুলোতে Joseph-এর নাম উল্লেখ আছে, আর মানুষ বলে সে কখনো বাড়তি জিনিস গছিয়ে দেয় না। তাদের রিভিউতে এটা নেই। এই বিশ্বাসের গল্পটা তারা কপি করতে পারবে না।</div></div>
+
+  <h3 class="sub-title">৬.৪ দ্রুত সমাধানযোগ্য জিনিস (Quick Wins)</h3>
+  <div class="card"><div class="en">There are three things I'd fix first, and two of them cost nothing but time.</div><div class="bn">প্রথমে তিনটা জিনিস ঠিক করা দরকার, আর এর দুটোতে কোনো খরচ লাগবে না, শুধু সময় লাগবে।</div></div>
+  <div class="card"><div class="en">First, compressing the images on your homepage — that alone should fix most of the 43-second load time.</div><div class="bn">প্রথমত, হোমপেজের ছবিগুলো compress করা — এটা করলেই ৪৩ সেকেন্ড লোড টাইমের বেশিরভাগ সমস্যা সমাধান হয়ে যাবে।</div></div>
+  <div class="card"><div class="en">Second, you're missing four categories on your Google Business Profile that your competitors already have, like Furnace Repair. That's a five-minute fix with no verification needed.</div><div class="bn">দ্বিতীয়ত, আপনার Google Business Profile-এ চারটা ক্যাটাগরি মিসিং যেগুলো আপনার প্রতিদ্বন্দ্বীদের আছে, যেমন Furnace Repair। এটা পাঁচ মিনিটের কাজ, কোনো ভেরিফিকেশন লাগবে না।</div></div>
+
+  <h3 class="sub-title">৬.৫ সমাধান দেখানো (Solution)</h3>
+  <div class="card"><div class="en">Now let's talk about the roadmap. In the first two weeks, we fix the foundation — the site speed, the GBP categories, the description.</div><div class="bn">এবার roadmap নিয়ে কথা বলি। প্রথম দুই সপ্তাহে আমরা মূল ভিত্তিটা ঠিক করব — সাইটের গতি, GBP ক্যাটাগরি, ডেসক্রিপশন।</div></div>
+  <div class="card"><div class="en">By weeks five through eight, we launch Google Ads for both Residential and Commercial, and get you live on Local Services Ads once you're verified.</div><div class="bn">পাঁচ থেকে আট সপ্তাহের মধ্যে আমরা Residential আর Commercial দুটোর জন্যই Google Ads চালু করব, আর ভেরিফিকেশন হয়ে গেলে Local Services Ads-এও নিয়ে যাব।</div></div>
+
+  <h3 class="sub-title">৬.৬ প্যাকেজ ও মূল্য বলা (Pricing)</h3>
+  <div class="card"><div class="en">There are three levels. Level 1 starts at two hundred ninety-nine dollars a month and covers your Google Business Profile and review system.</div><div class="bn">এখানে তিনটা লেভেল আছে। Level 1 শুরু হয় মাসে দুইশো নিরানব্বই ডলার দিয়ে, এটাতে আপনার Google Business Profile আর review সিস্টেম কভার হয়।</div></div>
+  <div class="card"><div class="en">Level 3, the full system, is eight ninety-nine a month and includes Google Ads, Local Services Ads, and the financing page.</div><div class="bn">Level 3, পুরো সিস্টেম, মাসে আটশো নিরানব্বই ডলার, এতে Google Ads, Local Services Ads, আর financing page সবই থাকবে।</div></div>
+  <div class="card"><div class="en">Since you'd be my first completed HVAC engagement, these are Founding Client Rates — locked in specifically for you.</div><div class="bn">যেহেতু আপনি আমার প্রথম সম্পূর্ণ HVAC ক্লায়েন্ট হবেন, এগুলো Founding Client Rate — বিশেষভাবে আপনার জন্য লক করা।</div></div>
+
+  <h3 class="sub-title">৬.৭ বন্ধ করা (Close)</h3>
+  <div class="card"><div class="en">Based on everything we just went through, which level feels like the right starting point for you?</div><div class="bn">আমরা যা যা দেখলাম তার ভিত্তিতে, কোন লেভেলটা আপনার জন্য শুরু করার সঠিক জায়গা মনে হচ্ছে?</div></div>
+  <div class="card"><div class="en">Once you decide, I'll send a simple agreement, and I can have the first fixes live within five business days.</div><div class="bn">আপনি সিদ্ধান্ত নিলেই আমি একটা সহজ চুক্তি পাঠিয়ে দেব, আর পাঁচ কর্মদিবসের মধ্যে প্রথম কাজগুলো চালু করে দিতে পারব।</div></div>
+
+  <a class="backtotop" href="#top">↑ উপরে সূচিপত্রে ফিরুন</a>
+
+  <!-- ============================================================ -->
+  <!-- SECTION 7: PORTFOLIO -->
+  <!-- ============================================================ -->
+  <h2 class="section-title" id="portfolio">৭. আমার Live Audit Report গুলো</h2>
+  <div class="portfolio-box">
+    <h3 style="font-family:'Hind Siliguri',sans-serif; color:#1F4E79;">Portfolio / Case Study হিসেবে ক্লায়েন্টকে দেখানোর জন্য</h3>
+    <ul>
+      <li><a href="https://alauddinbd71.github.io/houston-hvac-express/" target="_blank">Houston HVAC Express — Audit Report</a></li>
+      <li><a href="https://alauddinbd71.github.io/reliable-ac-solutions/" target="_blank">Reliable AC Solutions — Audit Report</a></li>
+      <li><a href="https://alauddinbd71.github.io/hexagon-air-heat/" target="_blank">Hexagon Air & Heat — Audit Report</a></li>
+    </ul>
+    <div class="bn" style="font-size:17px; color:#666; margin-top:10px;">
+      নতুন ক্লায়েন্টকে বলার সময় এভাবে ব্যবহার করতে পারেন — <span class="en" style="font-size:18px;">"Here are a couple of similar reports I've built for other HVAC businesses, so you can see the format."</span>
+    </div>
+  </div>
+
+  <div class="footer-brand">CallFlow™ Knowledge Series &middot; Residential HVAC Growth Specialist &middot; WhatsApp: +8801831591349</div>
+
+</div>
+
+</body>
+</html>
